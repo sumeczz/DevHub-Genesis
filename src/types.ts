@@ -1,0 +1,2 @@
+export interface Doc{id:string;path:string;title:string;category:string;tags:string[];type:"prompt"|"skill"|"document";favorite:boolean;updated:string;excerpt:string;content:string}
+export interface Stats{documents:number;prompts:number;skills:number;projects:number;categories:number;words:number;tags:number}
